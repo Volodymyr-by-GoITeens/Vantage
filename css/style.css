@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wdth@75..100&family=Teko&display=swap');
+:root {
+    --main-color: #000;
+    --secondary-color: #141414;
+    --accent-color: #99823d;
+    --text-color: #fff;
+    --background-color: #ebebeb;
+    --item-color: #222;
+}
+:root {
+    --main-font: "Open Sans", sans-serif;
+    --second-font: "Teko", sans-serif;
+}
+body {
+    font-family: var(--main-font);
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 11px;
+    letter-spacing: 2.72px;
+    text-transform: uppercase;
+    text-align: center;
+    background-image: linear-gradient(180deg, var(--background-color) 0%, var(--background-color) 55%, white 55%, white 100%);
+    background-repeat: no-repeat;
+}
+.container {
+    display: flex;
+    width: 1338px;
+    margin: auto;
+    align-items: center;
+}
+
+.design  {
+    margin-top: 40px;
+}
+.design::after {
+    content: "";
+    background-color: var(--item-color);
+    margin: 62px 0;
+    padding: 11px;
+}
+.design-list {
+    display: flex;
+    gap: 34px;
+    justify-content: space-between;
+}
+.design-item {
+    position: relative;
+}
+.design-img {
+    width: 412px;
+    height: 275px;
+}
+.design-new {
+    position: absolute;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+    line-height: 16.32px;
+    padding: 9px 36px;
+    top: 0;
+    left: 0;
+}
+.design-design {
+    position: absolute;
+    color: var(--text-color);
+    background-color: var(--accent-color);
+    line-height: 34px;
+    padding: 0 33px 68px;
+    bottom: -66px;
+    right: 0;
+}
+.design-name {
+    position: absolute;
+    color: var(--text-color);
+    background-color: var(--main-color);
+    font-family: var(--second-font);
+    font-size: 26px;
+    line-height: 26.11px;
+    text-transform: capitalize;
+    padding: 15px 95px 26px;
+    bottom: -66px;
+    left: 0;
+}
